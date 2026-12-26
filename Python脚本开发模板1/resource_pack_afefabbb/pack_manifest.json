@@ -1,0 +1,30 @@
+{
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "6a2dfe99-dac5-458d-97ba-bcbca1fe1a60",
+      "version": [
+        0,
+        0,
+        1
+      ],
+      "description": ""
+    }
+  ],
+  "header": {
+    "uuid": "afefabbb-2704-4ba7-a18b-4a54e080afa8",
+    "version": [
+      0,
+      0,
+      1
+    ],
+    "description": "",
+    "name": "resource_pack",
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ]
+  },
+  "format_version": 2
+}
